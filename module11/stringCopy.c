@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<string.h>
+int main(){
+
+    char a[21],b[32];
+    scanf("%s %s",a,b);
+
+    printf("%s\n",a);
+    strcpy(a,b);
+
+    printf("%s",a);
+    return 0;
+}
